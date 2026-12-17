@@ -1,6 +1,6 @@
 cask "umbilical" do
-  version "1.0.2"
-  sha256 "4b3aa05d12a93ceb27624ad01670f7cebea660cfb4b2bd954f661c576eefa52d"
+  version "1.0.3"
+  sha256 "a8cef642333f59a1b962dc233934240dbbc818769e6a00b1e23e916e1ff8b200"
 
   url "https://github.com/ks1686/umbilical/releases/download/v#{version}/umbilical-#{version}.dmg"
   name "umbilical"
